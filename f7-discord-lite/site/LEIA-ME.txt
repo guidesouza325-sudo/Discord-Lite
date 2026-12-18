@@ -1,0 +1,17 @@
+# Site oficial — F7 Discord Lite
+
+## Visualizar no computador
+1. Extraia o arquivo ZIP.
+2. Abra a pasta `site`.
+3. Dê dois cliques em `index.html` para abrir no navegador.
+
+## Publicar na internet
+Envie o conteúdo inteiro da pasta `site` para um serviço de hospedagem de sites estáticos (por exemplo, GitHub Pages, Netlify ou Cloudflare Pages).
+
+## Download
+O botão de download disponibiliza o pacote de código-fonte `F7-Discord-Lite-Vermelho-0.4.zip`. Ele não é um instalador `.exe`.
+
+## Personalização
+- `index.html`: textos e seções.
+- `style.css`: cores, layout e responsividade.
+- `script.js`: menu mobile e pequenos comportamentos.
